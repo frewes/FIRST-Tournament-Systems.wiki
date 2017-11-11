@@ -66,7 +66,6 @@ If time allows, judges may appreciate having extra time occasionally so they can
 This shouldn't really be changed for judging; the policy specifies what to do in the event that number of teams is not evenly divisible by number of judging panels.
 * Leave blanks: Just leave odd spots empty
 * Use surrogates: Fill odd spots with random teams (who have already been selected once) and mark them as "surrogates" (i.e. the session doesn't count for them)
-* Use stand-ins: Fill odd spots with "Stand-In" teams (regularly scheduled teams that aren't technically real.)  Stand-ins are scheduled regularly so that a team can take that place wholesale. **Currently not implemented correctly**
 
 ## Practice Tab
 This tab allows you to add Practice Rounds - regular match rounds which do not count in rankings.  Practice rounds are specified exactly the same as match rounds.
@@ -95,6 +94,17 @@ Specifies how many individual tables your tournament has.  For FLL, this should 
 
 ### Edit location names
 Opens a dialog to specify the display names of the tables.  All rounds are assumed to use the same tables, so when you change the table names of one round, all rounds will have the same table names.
+
+### [ADVANCED] Extra time in first instance
+If time allows, it can be helpful to provide volunteers with some extra time after the first match.  This gives them a little time to figure out how things will work and get into the rhythm.  The length of extra time is specified by the Extra Time control and is added to Duration (not buffer).
+
+### [ADVANCED] Extra time every N instances
+If time allows, volunteers may appreciate having extra time occasionally so they can have a breather or catch up with delays.  With this control, the scheduler will add an extra-time session as often as specified.  The length of extra time is specified by the Extra Time control and is added to Duration (not buffer).
+
+### [ADVANCED] Fill-in policy
+This specifies what to do in the event that number of teams is not evenly divisible by number of judging panels.  "Use surrogates" is recommended for matches, since it's good for teams to play with a partner.
+* Leave blanks: Just leave odd spots empty
+* Use surrogates: Fill odd spots with random teams (who have already been selected once) and mark them as "surrogates" (i.e. the session doesn't count for them)
 
 ## Breaks Tab
 Allows you to add/change/delete tournament breaks, both global and specific.
