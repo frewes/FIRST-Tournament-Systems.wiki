@@ -1,11 +1,10 @@
-# _FIRST_ LEGO League Scheduler - Parameters
 Generating a valid team schedule for a _FIRST_ LEGO League (FLL) tournament is a difficult process, requiring an intelligent balance of several parameters.  Before you begin, it helps to have the basic parameters of your tournament prepared (start time, end time, etc), but you can also use the scheduler to figure out how the event needs to be structured to work correctly.
 
 The _FIRST_ Australia Tournament Scheduler is sophisticated and expressive - there are a lot of highly configurable options available.  In order to simplify the process, the parameters are split into several areas.  There is also a set of Advanced options, which should not be necessary for a basic tournament but provides more customisability.
 
 _FIRST_ Australia recommends that you go through the tabs one at a time, and check all available options before generating your schedule.
 
-## Event Tab
+# Event Tab
 This tab contains the global features of the tournament. 
 
 ### Number of days
@@ -35,7 +34,7 @@ Sometimes teams need specific care.  There are several controls here that you ca
 ### [ADVANCED] Extra time (mins)
 Universally specifies the amount of time (in minutes) to be allocated in the case of extra time (for individual sessions or teams). 
 
-## Judging Tab
+# Judging Tab
 This tab specifies the parameters for every judging session.  Each team must attend each judging session once and only once.  In [ADVANCED] mode, you can edit judging display names, add new judging sessions, or delete judging sessions.
 Each judging session has a "Copy to all" button which copies all parameters (except display name and location names) to all other judging sessions.
 
